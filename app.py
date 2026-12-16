@@ -116,7 +116,7 @@ with t2:
 with t3:
     st.markdown('### Comparable hotel sales')
     st.warning('The following three transactions are fictional placeholders. Replace them with verified transaction evidence before using the comparable-sales result.')
-    comps=pd.DataFrame({'Property':['Illustrative Resort A','Illustrative Resort B','Illustrative Resort C'],'Sale price (AUD)':[145000000.,165000000.,128000000.],'Keys':[290,320,260],'Adjustment (%)':[0.,-5.,4.]})
+    comps=pd.DataFrame({'Property':['Illustrative Resort A','Illustrative Resort B','Illustrative Resort C','Illustrative Resort D','Illustrative Resort E'],'Sale price (AUD)':[145000000.,165000000.,128000000.,185000000.,210000000.],'Keys':[290,320,260,350,400],'Adjustment (%)':[0.,-5.,4.,-3.,2.]})
     upload=st.file_uploader('Optional: upload comparable-sales CSV',type='csv')
     if upload:
         try:
